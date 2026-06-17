@@ -1,0 +1,16 @@
+{
+  "name": "playwright-automation-learning",
+  "version": "1.0.0",
+  "description": "Playwright UI automation suite for Sauce Demo using the Page Object Model",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report"
+  },
+  "keywords": ["playwright", "automation", "qa", "testing"],
+  "author": "Hassan Ali Raza",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.44.0"
+  }
+}
